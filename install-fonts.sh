@@ -2,7 +2,7 @@
 
 set -e
 
-sudo pacman -S --needed noto-fonts noto-fonts-emoji noto-fonts-cjk ttf-jetbrains-mono inter-font
+sudo pacman -S --needed noto-fonts noto-fonts-emoji noto-fonts-cjk ttf-jetbrains-mono
 
 mkdir -p ~/.config/fontconfig
 
