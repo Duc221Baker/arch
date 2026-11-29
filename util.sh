@@ -23,6 +23,6 @@ sudo sensors-detect --auto
 
 sudo systemctl enable --now fstrim.timer
 
-sudo pacman -S --needed less
+sudo pacman -S --needed less wl-clipboard
 
 echo "Success."
